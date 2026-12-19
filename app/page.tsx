@@ -1,11 +1,12 @@
 import Link from "next/link";
 import Navigation from "./components/Navigation";
 import Button from "./components/Button";
+import AppLayout from "./components/AppLayout";
 import styles from "./home/home.module.css";
 
 export default function Home() {
   return (
-    <>
+    <AppLayout>
       <Navigation />
       <div className={styles.page}>
         <main className={styles.main}>
@@ -20,6 +21,6 @@ export default function Home() {
           <Button>Click me!</Button>
         </main>
       </div>
-    </>
+    </AppLayout>
   );
 }
