@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Navigation from "./components/Navigation";
+import Button from "./components/Button";
 import styles from "./home/home.module.css";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
           <Link href="/about" className={styles.link}>
             Go to About Page
           </Link>
+          <Button>Click me!</Button>
         </main>
       </div>
     </>

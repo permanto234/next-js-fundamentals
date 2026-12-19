@@ -1,0 +1,15 @@
+.button {
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #ffffff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.button:hover {
+  background: transparent;
+  color: #ffffff;
+}
