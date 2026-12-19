@@ -1,0 +1,9 @@
+export default function AboutPage() {
+  return (
+    <main>
+      <h1>About this course</h1>
+      <p>This is the very first course you will have taken about Next.js.</p>
+    </main>
+  );
+}
+
