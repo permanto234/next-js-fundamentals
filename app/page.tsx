@@ -3,6 +3,7 @@ import Navigation from "./components/Navigation";
 import Button from "./components/Button";
 import AppLayout from "./components/AppLayout";
 import Alert from "./components/Alert";
+import ProfileCard from "./components/ProfileCard";
 import styles from "./home/home.module.css";
 
 export default function Home() {
@@ -17,6 +18,31 @@ export default function Home() {
             Toivottavasti tämä kurssi on ihana ja en kyllästy kuoliaaksi :D
           </p>
           <Alert>Utility classes are styling this alert without a CSS module.</Alert>
+          <section className="w-full space-y-4" aria-labelledby="profiles-heading">
+            <h2 id="profiles-heading" className="text-lg font-bold text-white">
+              Meet the team
+            </h2>
+            <div className="grid w-full gap-5 md:grid-cols-2">
+              <ProfileCard
+                name="Aino Korhonen"
+                role="Product Designer"
+                email="aino@example.com"
+                location="Helsinki, Finland"
+                initials="AK"
+                accentColor="#7c3aed"
+                available
+                featured
+              />
+              <ProfileCard
+                name="Leo Nieminen"
+                role="Frontend Developer"
+                email="leo@example.com"
+                location="Tampere, Finland"
+                initials="LN"
+                accentColor="#0891b2"
+              />
+            </div>
+          </section>
           <Link href="/about" className={styles.link}>
             Go to About Page
           </Link>
