@@ -3,7 +3,7 @@ import styles from "./post.module.css";
 
 export default async function BlogPostPage() {
   const response = await fetch("http://localhost:3000/api/posts", {
-    next: { revalidate: 60 },
+    next: { revalidate: 10 },
   });
 
   if (!response.ok) {
