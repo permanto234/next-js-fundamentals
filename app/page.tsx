@@ -4,6 +4,7 @@ import Button from "./components/Button";
 import AppLayout from "./components/AppLayout";
 import Alert from "./components/Alert";
 import ProfileCard from "./components/ProfileCard";
+import ContactForm from "./components/ContactForm";
 import styles from "./home/home.module.css";
 
 export default function Home() {
@@ -42,6 +43,12 @@ export default function Home() {
                 accentColor="#0891b2"
               />
             </div>
+          </section>
+          <section className="w-full space-y-4" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" className="text-lg font-bold text-white">
+              Contact us
+            </h2>
+            <ContactForm />
           </section>
           <Link href="/about" className={styles.link}>
             Go to About Page
