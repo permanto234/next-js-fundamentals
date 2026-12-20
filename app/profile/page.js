@@ -8,7 +8,7 @@ export default async function ProfilePage() {
   }
 
   const user = await response.json();
-
+  console.log('Rendering profile on server') 
   return (
     <main>
       <h1>Welcome, {user.name}! You are {user.age} years old now.</h1>
